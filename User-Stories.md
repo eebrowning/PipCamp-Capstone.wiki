@@ -1,7 +1,7 @@
 Users
 --
 
-C: As a new user, I'd like to be able to sign up for an account to browse PipCamp
+C: As a new user, I'd like to be able to sign up for an account to browse PipCamp/
 R: As a user, I want to be able to browse spots/reservations
 
 
