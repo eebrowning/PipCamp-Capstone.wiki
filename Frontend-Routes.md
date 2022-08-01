@@ -1,16 +1,13 @@
 Front End Routes
 -
-Splash/Home Page
+Home Page
 ```GET /```
+
+Location Page
+-
+```GET /locations/:id```
 
 Profile Page
 -
-```GET /users/id```
+```GET /users/:id```
 
-Individual Character Page
--
-```GET /characters/:id```
-
-Extended Comments Page
--
-```GET /comments/:id```
