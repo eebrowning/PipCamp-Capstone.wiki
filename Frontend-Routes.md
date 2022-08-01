@@ -11,6 +11,9 @@ Profile Page
 -
 ```GET /users/:id```
 
-https://user-images.githubusercontent.com/51832487/182249799-7fc1948f-d6ed-4ce3-9853-1c0491117729.mov
+
+![Screen Shot 2022-08-01 at 3 31 09 PM](https://user-images.githubusercontent.com/51832487/182250188-a09f05c1-ed69-4c90-9afa-6dbaea5df5c4.png)
+![Screen Shot 2022-08-01 at 3 31 29 PM](https://user-images.githubusercontent.com/51832487/182250195-90a2fa4b-c61e-47a7-b937-162d2b76ad22.png)
+![Screen Shot 2022-08-01 at 3 32 14 PM](https://user-images.githubusercontent.com/51832487/182250205-3d683588-7c41-4fcc-a306-46e60d0697d7.png)
 
 
