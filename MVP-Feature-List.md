@@ -4,7 +4,7 @@ PipCamp is a video game-themed HipCamp, where users can create pages for their f
 
 
 1. Create account and Demo Login
---
+***
 
 - Users can sign up, log in, and log out with their own information
 - Users can sign in as a demo user
@@ -44,3 +44,5 @@ PipCamp is a video game-themed HipCamp, where users can create pages for their f
 7. BONUS
 --
 Search bar, AWS for images? Google locations for real locations?
+
+
