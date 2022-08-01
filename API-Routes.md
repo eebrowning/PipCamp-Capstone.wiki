@@ -1,14 +1,14 @@
 Home
 --
-```GET /```
+- ```GET /```
 
 
 Auth/Users
 --
-```GET /signup```
-```POST /signup```
-```GET /login```
-```POST /login```
+- ```GET /signup```
+- ```POST /signup```
+- ```GET /login```
+- ```POST /login```
 
 Locations
 --
