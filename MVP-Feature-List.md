@@ -1,5 +1,5 @@
 MVP Features
--
+--
 PipCamp is a video game-themed HipCamp, where users can create pages for their favorite game locations, review, favorite and create bookings to visit those locations. "Just imagine being there" "Vrcation"
 
 
