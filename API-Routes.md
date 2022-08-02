@@ -13,7 +13,7 @@ Auth/Users
 Locations
 --
 - ```GET /locations``` get all locations
-- ```POST /locations/:id``` create a new location
+- ```POST /new_location``` create a new location
 - ```GET /locations/:id``` get a specific location
 - ```PUT /locations/:id``` edit a location
 - ```DELETE /locations/:id``` delete a location
