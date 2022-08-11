@@ -22,20 +22,5 @@ PipCamp is a video game-themed HipCamp, where users can create pages for their f
 - Logged in users can edit and delete their location reviews
 - All users can see all reviews on locations
 
-5. Bookings
-- Logged in users can reserve a booking at locations, given a date and party size
-- Logged in users can see a list of their bookings
-- Logged in users can delete their bookings
-
-
-6. Favorites
-- Logged in uses can favorite spots to view for later
-- Logged in users can see their favorites in one place and see an icon/display on favorited place pages
-- Logged in users can remove locations from their favorites
-
-
-7. BONUS
-***
-Search bar, AWS for images? Google locations for real locations?
 
 
