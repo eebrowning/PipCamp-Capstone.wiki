@@ -25,16 +25,3 @@ Reviews
 - ```PUT /reviews/:locationId/``` edit review for location
 - ```DELETE /reviews/:locationId/``` delete review for location
 
-
-Bookings
---
-- ```POST /bookings``` create new booking
-- ```GET /bookings/``` read bookings by user if user owns bookings
-- ```DELETE /bookings/:userId/:locationId``` delete bookings
-
-
-Favorites
---
-- ```POST /favorite/:locationId``` create new booking
-- ```GET /favorites/``` read favorites by user if user owns favorites
-- ```DELETE /favorites/:userId/:locationId``` delete favorite
