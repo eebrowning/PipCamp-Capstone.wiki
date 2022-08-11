@@ -1,5 +1,5 @@
-# TableOpen README
-Welcome to the README for TableOpen!
+# PipCamp README
+Welcome to the README for PipCamp!
 Live Link https://pip-camp.herokuapp.com
 PipCamp is a HipCamp-spirited clone where users can add and review locations from their favorite fallout games
 
