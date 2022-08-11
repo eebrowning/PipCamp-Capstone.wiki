@@ -96,5 +96,6 @@ Great care was put into making a visual clone that applies a different 'brand' w
 
 ### Location Page
 ![Location-top](https://user-images.githubusercontent.com/51832487/184191846-9dd340cf-f21f-44fc-bde5-fcfcd7e61c59.png)
-![Reviews](https://user-images.githubusercontent.com/51832487/184192039-3359a827-4822-416c-b827-81b94f6e6c75.png
+
+![Reviews](https://user-images.githubusercontent.com/51832487/184192039-3359a827-4822-416c-b827-81b94f6e6c75.png)
 
