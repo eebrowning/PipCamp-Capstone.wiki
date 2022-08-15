@@ -1,10 +1,12 @@
 Welcome to the PipCamp-Capstone wiki!
 
+PipCamp is a HipCamp-ish clone where users can add and review locations from their favorite fallout games
+
+
 
 # PipCamp README
 Welcome to the README for PipCamp!
 Live Link https://pip-camp.herokuapp.com
-PipCamp is a HipCamp-spirited clone where users can add and review locations from their favorite fallout games
 
 ## Index
 - Features
