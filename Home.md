@@ -3,7 +3,6 @@ Welcome to the PipCamp-Capstone wiki!
 PipCamp is a HipCamp-ish clone where users can add and review locations from their favorite fallout games
 
 
-
 # PipCamp README
 Welcome to the README for PipCamp!
 Live Link https://pip-camp.herokuapp.com
@@ -29,15 +28,20 @@ A navigation component is always visible anywhere on the application for quick a
 ### Demo User
 A convenient Demo User button is available for users who may not wish to create an account
 ### Locations
-Users may browse all locations on the site on the main page, and click their respective cards to view details and reviews on the location
+Users may browse all locations on the site on the main page, and click their respective cards to view details and reviews on the location. Users can upload their images to AWS instead of just providing a URL
 ### Reviews
 Users are able to leave a review for a location and leave their recommendation(yes/no). Each user can make 1 review per location
-
+### Favorites
+Users are able to mark a location as a favorite, and see it and delete it on location and their user profile
+### Reservations
+Users are able to make a faux-reservation at an in-game location, and see it and delete it on their user profile
 
 ## Components
 
 - Locations: Locations, LocationPage, LocationForm, EditLocationForm
 - Reviews: Reviews(on LocationPage), ReviewForm, EditReviewForm
+- Favorites
+- Reservations
 - User 
 - Footer
 - NavBar
@@ -71,6 +75,15 @@ Users are able to leave a review for a location and leave their recommendation(y
 - GET /:userId - get logged in user's details
 ## Redux Store Tree
 
+### /favorites
+- GET /:userId- Get all favorites for user
+- POST /new/favorite - Post a new favorite
+- DELETE /:favoriteId/delete - delete a favorite
+
+### /reservations
+- GET /:userId- Get all reservations for user
+- POST /new/reservation - Post a new review
+- DELETE /:reservationId/delete - delete a review
 
 ## Installation
 1. Clone PipCamP
@@ -90,9 +103,7 @@ PipCamp was built using Flask as its backend, and React / Redux for its front en
 Great care was put into making a visual clone that applies a different 'brand' with the original format. I used colors common to Fallout 4 to hopefully achieve an appropriate theme with the 'bones' of HipCamp.
 
 ## Planned Features
- - [ ] Users can upload their images to AWS instead of just providing a URL
  - [ ] Fallout Locations are all existing US cities: using google maps api, users can pin the real-world city where the in-game loction can be found
- - [ ] Users can make faux reservations(maybe a 'I visited this in-game' toggle) that allows for review only if they have visited.
  - [ ] Location recommendation rate will appear as a statistic at the top of location details
 ## Screenshots
 ### Locations
